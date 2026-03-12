@@ -1,0 +1,27 @@
+
+/*Student Name: Bryan Sevilla
+Assignment Name: Project 2: Portfolio Planning Docs
+Date: 3/11/2026
+*/
+
+body{
+    background-color:#FCEA90 ;
+}
+
+header{
+    background-color:#56A7A7;
+    color:#F9FBFC;  
+    text-align: center;
+    padding:.5rem;
+    font-size:1.5em;
+}
+
+footer{
+    background-color:#56A7A7 ;  
+    color:#F9FBFC;
+    padding:1em;
+}   
+img{
+    
+     border:5px solid #F9FBFC;
+}
